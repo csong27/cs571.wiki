@@ -1,5 +1,7 @@
 ### Part-of-Speech Tagging Results
-* Perceptron vs. AdaGrad.
 
+* **Perceptron vs. AdaGrad.**
 
-* Averaging vs. non-averaging.
+1. Unaveraged
+
+* **Averaging vs. non-averaging.**
