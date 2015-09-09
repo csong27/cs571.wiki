@@ -2,6 +2,7 @@
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
 * [Reading](Reading).
+* [Part of Speech Tagging Results](Part of Speech Tagging Results).
 
 ### Instructor ###
 * [Jinho D. Choi](http://mathcs.emory.edu/~choi)
