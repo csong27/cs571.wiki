@@ -1,1 +1,1 @@
-* [Part of Speech Tagging](Part of Speech Tagging).
+* [Part of Speech Tagging Results](Part of Speech Tagging Results).
