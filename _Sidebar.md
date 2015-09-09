@@ -1,7 +1,4 @@
 #### CS571: Natural Language Processing
-* [Syllabus](Syllabus).
-* [Schedule](Schedule).
-* [Reading](Reading).
 * [Part of Speech Tagging Results](Part of Speech Tagging Results).
 
 ### Instructor ###
