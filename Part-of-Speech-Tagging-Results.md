@@ -22,3 +22,12 @@ We can see a huge improvement when we used averaged weight in perceptron. It is 
  2. Adagrad
 ![](https://github.com/csong27/cs571/blob/master/src/test/resources/edu/emory/mathcs/nlp/img/AvsUA(A).png)
 As explained above. Averaging the weight does not help the adagrad with hinge loss.
+
+* **L2 Regularization.**
+ 1. Perceptron
+![](https://raw.githubusercontent.com/csong27/cs571/master/src/test/resources/edu/emory/mathcs/nlp/img/L2(P).png)
+
+ 2. Adagrad
+![](https://raw.githubusercontent.com/csong27/cs571/master/src/test/resources/edu/emory/mathcs/nlp/img/L2(A).png)
+
+Given my implementation of L2 regularization is correct, we could not see much improvement on the accuracy. One possible reason for that is the test data set is pretty similar to the training data set so that overfitting on the training data set will not hurt the accuracy much. If the test data set is very different from the training data set, L2 regularization should improve the accuracy by beating overfitting of weight on training data set. 
