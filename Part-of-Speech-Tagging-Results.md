@@ -31,5 +31,3 @@ As explained above. Averaging the weight does not help the adagrad with hinge lo
 ![](https://raw.githubusercontent.com/csong27/cs571/master/src/test/resources/edu/emory/mathcs/nlp/img/L2(A).png)
 
 Given my implementation of L2 regularization is correct, we could not see much improvement on the accuracy. One possible reason for that is the test data set is pretty similar to the training data set so that overfitting on the training data set will not hurt the accuracy much. If the test data set is very different from the training data set, L2 regularization should improve the accuracy by beating overfitting of weight on training data set. 
-
-<font color="red">Could you point me to your source code doing L2-regularization?  Thanks.</font>
