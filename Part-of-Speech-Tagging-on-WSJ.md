@@ -11,11 +11,14 @@ Inspired by [here](http://deeplearning.net/tutorial/gettingstarted.html#early-st
 ### Results on different training methods
 
 1. AdaGrad: batch ratio = 0.1, average = false, learning rate = 0.01, bias = 0.0
-Final score: 97.21
+
+**Final score: 97.21**
 
 2. AdaDelta: batch ratio = 0.1, average = false, learning rate = 0.01, decaying rate = 0.4, bias = 0.0 
+
 Final score: 97.19
 
 3. Liblinear L2-SVC: loss = 1, cost = 0.1, tolerance = 0.0, bias = 0.0
+
 Final score: 96.99
 
