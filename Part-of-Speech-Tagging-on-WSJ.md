@@ -28,3 +28,8 @@ loss = 1, cost = 0.1, tolerance = 0.0, bias = 0.0
 
 Final score: 96.99
 
+**Perceptron:**
+
+average = true, learning rate = 0.01, bias = 0.0
+
+Final score: 96.96
