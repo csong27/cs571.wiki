@@ -39,3 +39,5 @@ Final score: 96.96
 In my case, given the same hyper-parameter passed, AdaGrad actually achieved a better result than AdaDelta, while both of them are lot better than SVM or Perceptron. An interesting graph that might explain why annealing the learning rate can help:
 
 ![](http://cs231n.github.io/assets/nn3/opt2.gif)
+
+![](http://cs231n.github.io/assets/nn3/opt1.gif)
