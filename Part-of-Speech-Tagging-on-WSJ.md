@@ -36,10 +36,10 @@ average = true, learning rate = 0.01, bias = 0.0
 
 Final score: 96.96
 
-In my case, given the same hyper-parameter passed, AdaGrad actually achieved a better result than AdaDelta, while both of them are lot better than SVM or Perceptron. An interesting graph that might explain why annealing the learning rate can help:
+In my case, given the same hyper-parameter passed, AdaGrad actually achieved a better result than AdaDelta, while both of them are lot better than SVM or Perceptron. Two interesting graphs that might explain why annealing the learning rate can help:
 
 ![](http://cs231n.github.io/assets/nn3/opt2.gif)
 
 ![](http://cs231n.github.io/assets/nn3/opt1.gif)
 
-All these graphs came from [here](http://cs231n.github.io/neural-networks-3/#ada). Clearly, traditional stochastic  gradient descent can not compete with adaptive learning rate in terms of speed and accuracy (sometimes it does not even find the global optimal).  
+All these graphs came from [here](http://cs231n.github.io/neural-networks-3/#ada), which shows how different learning rate methods find the optimal cost. Clearly, traditional stochastic  gradient descent can not compete with adaptive learning rate in terms of speed and accuracy (sometimes it does not even find the global optimal).  
