@@ -14,7 +14,7 @@ Inspired by [here](http://deeplearning.net/tutorial/gettingstarted.html#early-st
 
 batch ratio = 0.1, average = false, learning rate = 0.01, bias = 0.0
 
-**Final score: 97.21**
+Final score: **97.21**
 
 **AdaDelta:**
 
