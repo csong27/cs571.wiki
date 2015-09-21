@@ -8,7 +8,9 @@ Inspired by [here](http://deeplearning.net/tutorial/gettingstarted.html#early-st
 
 3. if the score failed to improve and we reach our patience, we stop the training process before it reaches its maximum limit.
 
-### Results on different training methods
+4. the accuracy in this case did not improve because of the high accuracy that the task can already achieve. However, this method can be applied to other task to combat over-fitting. 
+
+### Results
 
 **AdaGrad:**
 
@@ -33,3 +35,7 @@ Final score: 96.99
 average = true, learning rate = 0.01, bias = 0.0
 
 Final score: 96.96
+
+In my case, given the same hyper-parameter passed, AdaGrad actually achieved a better result than AdaDelta, while both of them are lot better than SVM or Perceptron. An interesting graph that might explain why annealing the learning rate can help:
+
+![](http://cs231n.github.io/assets/nn3/opt2.gif)
