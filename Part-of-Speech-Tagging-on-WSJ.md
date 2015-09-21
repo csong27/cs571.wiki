@@ -42,4 +42,4 @@ In my case, given the same hyper-parameter passed, AdaGrad actually achieved a b
 
 ![](http://cs231n.github.io/assets/nn3/opt1.gif)
 
-All these graphs came from [here](http://cs231n.github.io/neural-networks-3/#ada). Clearly, traditional stochastic  gradient descent can not compete with adaptive learning rate in terms of speed and accuracy.  
+All these graphs came from [here](http://cs231n.github.io/neural-networks-3/#ada). Clearly, traditional stochastic  gradient descent can not compete with adaptive learning rate in terms of speed and accuracy (sometimes it does not even find the global optimal).  
