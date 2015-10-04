@@ -1,4 +1,4 @@
-1. Negative sampling in bag-of-words 
+### Negative sampling in bag-of-words 
 
 In word2vec.java
 
@@ -30,4 +30,4 @@ In NegativeSampling.java
 
 It will learning the central word with label 1 first and then learn the sampled word with label zero in the for loop and get update the error in neu1e
 
-2. Negative sampling in skip-grams
+### Negative sampling in skip-grams
