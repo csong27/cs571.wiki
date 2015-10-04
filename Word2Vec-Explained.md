@@ -87,9 +87,6 @@ Where l1 is the offset of the context word and l2 is the offset for the target w
                  score += syn0[k+l1] * syn1[k+l2]
 
 
-In here the score is calculated as the the input weight w.r.t the context word multiplies the output weight w.r.t the central word. 
-Whereas I think the score should be the input weight w.r.t the central word and the output weight w.r.t the context word?
-
-
-                score += syn0[k+l2] * syn1[k+l1]
+In here the score is calculated as the the input weight w.r.t the context word multiplies the output weight w.r.t the target word. 
+However I think in skip-gram, the target word should be the central word with label one and sampled word with label zero. Should the input offset l1 be the index of the central word and l2 be the index of the context word when the label is one?
 
