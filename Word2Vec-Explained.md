@@ -81,7 +81,7 @@ The difference is that in the Optimizer.java, the learnSkipGram function does th
 			for (k=0; k<vector_size; k++) syn1[k+l2] += syn0[k+l1] * gradient;
 		}
 
-Where l1 is the offset of the context word and l2 is the offset for the central word
+Where l1 is the offset of the context word and l2 is the offset for the target word
 
 
                  score += syn0[k+l1] * syn1[k+l2]
