@@ -81,13 +81,16 @@ The difference is that in the Optimizer.java, the learnSkipGram function does th
 			for (k=0; k<vector_size; k++) syn1[k+l2] += syn0[k+l1] * gradient;
 		}
 
+**Question**
 Where l1 is the offset of the context word and l2 is the offset for the central word
 
 
                  score += syn0[k+l1] * syn1[k+l2]
 
 
-In here the score is calculated as the the input weight w.r.t the context word multiplies the output weight w.r.t the central word. Whereas I think the score should be the input weight w.r.t the central word and the output weight w.r.t the context word?
+In here the score is calculated as the the input weight w.r.t the context word multiplies the output weight w.r.t the central word. 
+
+Whereas I think the score should be the input weight w.r.t the central word and the output weight w.r.t the context word?
 
 
                 score += syn0[k+l2] * syn1[k+l1]
