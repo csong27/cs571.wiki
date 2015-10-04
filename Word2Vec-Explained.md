@@ -31,3 +31,60 @@ In NegativeSampling.java
 It will learning the central word with label 1 first and then learn the sampled word with label zero in the for loop and get update the error in neu1e
 
 ### Negative sampling in skip-grams
+
+In word2vec.java
+
+	void skipGram(int[] words, int index, int window, Random rand, float[] neu1e)
+	{
+		int i, j, k, l1, word = words[index];
+		
+		for (i=-window,j=index+i; i<=window; i++,j++)
+		{
+			if (i == 0 || words.length <= j || j < 0) continue;
+			l1 = words[j] * vector_size;
+			Arrays.fill(neu1e, 0);
+			optimizer.learnSkipGram(rand, word, W, V, neu1e, alpha_global, l1);
+			
+			// input -> hidden
+			for (k=0; k<vector_size; k++) W[l1+k] += neu1e[k];
+		}
+	}
+
+In the for loop, it will send the central word window times to the optimizer (Negative Sampling) and update the weight window times according to the error.
+
+In NegativeSampling.java
+
+	public void learnSkipGram(Random rand, int word, float[] syn0, float[] syn1, float[] neu1e, double alpha, int l1)
+	{
+		learnSkipGram(1, word, syn0, syn1, neu1e, alpha, l1);
+		
+		for (int sample : getNegativeSamples(rand, word))
+			learnSkipGram(0, sample, syn0, syn1, neu1e, alpha, l1);
+	}
+
+it will again update the word with label one and and update the negative samples with label zero.
+
+The difference is that in the Optimizer.java, the learnSkipGram function does the following:
+
+		int l2 = word * vector_size, k;
+		double score = 0, gradient;
+		
+		// input -> output
+		for (k=0; k<vector_size; k++) score += syn0[k+l1] * syn1[k+l2];
+		gradient = (label - sigmoid.get(score)) * alpha;
+		
+		if (gradient != 0)
+		{
+			// output -> hidden
+			for (k=0; k<vector_size; k++) neu1e[k] += syn1[k+l2] * gradient;
+			// input -> output
+			for (k=0; k<vector_size; k++) syn1[k+l2] += syn0[k+l1] * gradient;
+		}
+
+Where l1 is the offset of the context word and l2 is the offset for the central word
+
+score += syn0[k+l1] * syn1[k+l2]
+
+In here the score is calculated as the the input weight w.r.t the context word multiplies the output weight w.r.t the central word. Whereas I think the score should be the input weight w.r.t the central word and the output weight w.r.t the context word?
+
+score += syn0[k+l2] * syn1[k+l1]
