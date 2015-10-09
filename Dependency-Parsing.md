@@ -1,1 +1,1 @@
-TBD
+To run the parser, simply clone all the sources including train.txt and trainVector.txt.
