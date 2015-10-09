@@ -7,3 +7,14 @@
 3. If you want to run neural network model, run DEPNeuralNetworkTrain.java instead of DEPTrain.java. The config file must also changes, in your command line, type:
 
         java DEPNeuralNetworkTrain.java -c src/main/resources/configuration/config_neural_dep.xml -t wsj/dep/trn -d wsj/dep/dev -te dep -de dep
+
+### Some Issues
+
+1. My DEPParser extends the old NLPComponent<N,L,S extends NLPState<N,L>>, so it might be compatible with the latest code on the main course webpage. The SpeedTest.java needs to make some changes, which are already been pushed to my forked webpage. Other changes in MultinomialWeightVector.java to avoid exceptions.
+
+2. My pre-trained model is exceeding the size limit of github upload. So it is not on the webpage currently.
+
+
+
+2. 
+
