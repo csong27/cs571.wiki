@@ -12,7 +12,7 @@
 
 1. My DEPParser extends the old NLPComponent which has N,L,S extends NLPState<N,L>, so it might be compatible with the latest code on the main course webpage. The SpeedTest.java needs to make some changes, which are already been pushed to my forked webpage. Other changes in MultinomialWeightVector.java to avoid exceptions.
 
-2. My pre-trained model is **exceeding the size limit of github upload**. So it is **not **on the webpage currently.
+2. My pre-trained model is **exceeding the size limit of github upload**. So it is **not ** on the webpage currently.
 
 ###Codes for this Homework
 
