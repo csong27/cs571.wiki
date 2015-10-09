@@ -23,3 +23,5 @@
 3. All the code under package **edu.emory.mathcs.nlp.bin** except for POSTrain.java. This package includes the neural network wrapper.
 
 4. All the code under package **edu.emory.mathcs.nlp.component.dep**, which contains the parser, state and feature template.
+
+5. I made some changes in NLPTrain.java. See the details in **myTrainOnline **function.
