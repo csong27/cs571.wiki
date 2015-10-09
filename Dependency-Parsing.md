@@ -14,7 +14,8 @@
 
 2. My pre-trained model is exceeding the size limit of github upload. So it is not on the webpage currently.
 
+###Codes for this Homework
 
+1. All the codes under package edu.emory.mathcs.nlp.test. GenerateFiles.java is used to convert our data set into raw text. Word2VecRawTextExample.java is to train the word vectors based on the raw text. VectorReader.java is used by FeatureTemplate to read the vectors corresponding the word.
 
 2. 
-
