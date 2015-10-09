@@ -6,4 +6,4 @@
 
 3. If you want to run neural network model, run DEPNeuralNetworkTrain.java instead of DEPTrain.java. The config file must also changes, in your command line, type:
 
-java DEPNeuralNetworkTrain.java -c src/main/resources/configuration/config_neural_dep.xml -t wsj/dep/trn -d wsj/dep/dev -te dep -de dep
+        java DEPNeuralNetworkTrain.java -c src/main/resources/configuration/config_neural_dep.xml -t wsj/dep/trn -d wsj/dep/dev -te dep -de dep
