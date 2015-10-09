@@ -17,6 +17,8 @@
 Here is the link to the pre-trained model with Stanford golden label:
 [Stanford Model](https://drive.google.com/file/d/0B-Sax9UIUp6ickhLZVlaRGdodTg/view?usp=sharing)
 
+Here is the link to the pre-trained model with Malt Parser golden label:
+[Malt Model](https://drive.google.com/file/d/0B-Sax9UIUp6iM2ItLTF1RWJIU0U/view?usp=sharing)
 
 
 ###Codes for this Homework
