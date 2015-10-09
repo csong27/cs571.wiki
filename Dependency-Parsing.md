@@ -16,6 +16,10 @@
 
 ###Codes for this Homework
 
-1. All the codes under package edu.emory.mathcs.nlp.test. GenerateFiles.java is used to convert our data set into raw text. Word2VecRawTextExample.java is to train the word vectors based on the raw text. VectorReader.java is used by FeatureTemplate to read the vectors corresponding the word.
+1. All the codes under package **edu.emory.mathcs.nlp.test**. GenerateFiles.java is used to convert our data set into raw text. Word2VecRawTextExample.java is to train the word vectors based on the raw text. VectorReader.java is used by FeatureTemplate to read the vectors corresponding the word.
 
-2. 
+2. AdaGradRegression is implemented under package **edu.emory.mathcs.nlp.learn.optimization.sgd**, which is the main algorithm that used for training.
+
+3. All the code under package **edu.emory.mathcs.nlp.bin** except for POSTrain.java. This package includes the neural network wrapper.
+
+4. All the code under package **edu.emory.mathcs.nlp.component.dep**, which contains the parser, state and feature template.
