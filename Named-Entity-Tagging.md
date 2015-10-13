@@ -1,3 +1,6 @@
+Since this is a multi-class f1 score, we need to calculate the score for each class, then take the average.
+
+
     public double getF1(NERNode[] gold, NERNode[] sys)
     {
         int len = gold.length;
