@@ -1,4 +1,4 @@
-Since this is a multi-class f1 score, we need to calculate the score for each class, then take the average.
+Since this is a multi-class f1 score, we need to calculate the score for each class, then take the average (or actually weighted average based on size of class?). 
 
 
     public double getF1(NERNode[] gold, NERNode[] sys)
