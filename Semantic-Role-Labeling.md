@@ -2,10 +2,13 @@
     {
         NLPNode head, curr = nodes[predicateID];
         List<NLPNode> list = new ArrayList<>();
+
         //child and descendant
         list.addAll(curr.getSubNodeList());
+
         //getSubNodeList is inclusive, remove curr
         list.remove(curr);
+
         //ancestor's dependent
         while (true){
             head = curr.getDependencyHead();
